@@ -1,4 +1,5 @@
 //play sound function
+
 const playSound = (event) => {
   const audio = document.querySelector(`audio[data-key = "${event.keyCode}"]`);
 
@@ -20,3 +21,4 @@ const removePlaying = (e) => {
 const keys = document.querySelectorAll(".key");
 keys.forEach(key => key.addEventListener('transitionend', removePlaying));
 window.addEventListener('keydown', playSound);
+
